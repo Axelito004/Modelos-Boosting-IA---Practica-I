@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# datos y modelos grandes
+data/
+models/
+*.h5
+*.pkl
+
+# IDE
+.vscode/
+.idea/
